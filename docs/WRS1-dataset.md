@@ -35,13 +35,14 @@ Status: draft
 
 ## Episode 字段说明
 
-每个 episode 是一个 [MPDS](https://mpds-python.readthedocs.io) 文件。每个 episode 都必须包含以下字段：
+每个 episode 是一个 [MPDS](https://mpds-python.readthedocs.io) 文件。每个 episode 包含以下字段：
 
 | 字段 | 说明 | 频率 | 数据结构 |
 | --- | --- | --- | --- |
 | `task_description` | 任务描述；按步骤分开[^1] | 100Hz | `array((n,), dtype=str)` |
-| `submode` | 子模式，必须是以下选项之一：`WAITING`/`COLLECTING`[^2] | 100Hz | `str` |
+| `submode` | （可选）子模式，必须是以下选项之一：`WAITING`/`COLLECTING`[^2] | 100Hz | `str` |
 | `camera.front_head.rgb` | 头部相机 RGB 图像 | 20Hz | `array((h, w, 3), dtype=uint8)` |
+| `camera.front_head_wide.rgb` | （可选）头部广角相机 RGB 图像 | 20Hz | `array((h, w, 3), dtype=uint8)` |
 | `camera.left_hand.rgb` | 左手相机 RGB 图像 | 20Hz | `array((h, w, 3), dtype=uint8)` |
 | `camera.right_hand.rgb` | 右手相机 RGB 图像 | 20Hz | `array((h, w, 3), dtype=uint8)` |
 | `imu.orientation` | IMU 方向四元数 `[qw, qx, qy, qz]` | 100Hz | `array((4,), dtype=float64)` |
