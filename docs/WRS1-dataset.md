@@ -40,6 +40,7 @@ Status: draft
 | 字段 | 说明 | 频率 | 数据结构 |
 | --- | --- | --- | --- |
 | `task_description` | 任务描述；按步骤分开[^1] | 100Hz | `array((n,), dtype=str)` |
+| `submode` | 子模式，必须是以下选项之一：`WAITING`/`COLLECTING` | 100Hz | `str` |
 | `camera.front_head.rgb` | 头部相机 RGB 图像 | 20Hz | `array((h, w, 3), dtype=uint8)` |
 | `camera.left_hand.rgb` | 左手相机 RGB 图像 | 20Hz | `array((h, w, 3), dtype=uint8)` |
 | `camera.right_hand.rgb` | 右手相机 RGB 图像 | 20Hz | `array((h, w, 3), dtype=uint8)` |
