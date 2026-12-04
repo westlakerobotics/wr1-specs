@@ -40,7 +40,7 @@ Status: draft
 | 字段 | 说明 | 频率 | 数据结构 |
 | --- | --- | --- | --- |
 | `task_description` | 任务描述；按步骤分开[^1] | 100Hz | `array((n,), dtype=str)` |
-| `submode` | 子模式，必须是以下选项之一：`WAITING`/`COLLECTING` | 100Hz | `str` |
+| `submode` | 子模式，必须是以下选项之一：`WAITING`/`COLLECTING`[^2] | 100Hz | `str` |
 | `camera.front_head.rgb` | 头部相机 RGB 图像 | 20Hz | `array((h, w, 3), dtype=uint8)` |
 | `camera.left_hand.rgb` | 左手相机 RGB 图像 | 20Hz | `array((h, w, 3), dtype=uint8)` |
 | `camera.right_hand.rgb` | 右手相机 RGB 图像 | 20Hz | `array((h, w, 3), dtype=uint8)` |
@@ -51,3 +51,4 @@ Status: draft
 | `mocap.hand.dof_positions` | 动捕手部关节目标自由度位置 | 100Hz | `array((d_hand,), dtype=float64)` |
 
 [^1]: 当前一切任务仅涉及单个步骤，因此，n 始终为 1。
+[^2]: `WAITING` 用于数采人员的准备阶段及 mistake 数据采集，`COLLECTING` 用于正式数据采集。按照现有预处理流程，`WAITING` 数据会参与预处理，并在预处理结束后被删除。
