@@ -32,6 +32,19 @@ Only `config_name` is restricted to a predefined set of values.
 
 New configurations MUST be added to this table before use.
 
+### 3.1. Configuration definition
+
+A new configuration MUST be defined for:
+
+- Changes to robot embodiment, kinematics, or sensor configuration that materially affect the recorded data.
+- Backward-incompatible changes to episode fields, data types, shapes, or semantics.
+- Backward-incompatible changes to sampling frequencies or temporal alignment.
+- Changes to data collection or processing procedures that break compatibility with the existing configuration.
+
+Differences in tasks or collection objectives MUST NOT, by themselves, warrant a new configuration.
+
+For example, G1 OEM and G1 with dual RealSense cameras require distinct configurations, whereas pick-and-place and object sorting using the same setup do not.
+
 ## 4. Episode format
 
 Each episode MUST be stored as an [MPDS](https://mpds-python.readthedocs.io) file named `data.mpds.mp4`.
