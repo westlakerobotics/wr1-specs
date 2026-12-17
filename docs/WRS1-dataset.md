@@ -28,7 +28,7 @@ Only `config_name` is restricted to a predefined set of values.
 
 | Configuration name | Applicable standard |
 |---|---|
-| `unitree_g1_29dof` | [WRS2 — Unitree G1 29-DOF](./WRS2-dataset_config_unitree_g1_29dof.md) |
+| `unitree_g1_29dof_wrs2` | [WRS2 — Unitree G1 29-DOF](./WRS2-dataset_config_unitree_g1_29dof_wrs2.md) |
 
 New configurations MUST be added to this table before use.
 
@@ -55,7 +55,7 @@ Episode fields, data types, sampling frequencies, and acquisition or processing 
 
 ```text
 <root>/
-└── unitree_g1_29dof/
+└── unitree_g1_29dof_wrs2/
     ├── pick_and_place+wr1-robo-4g/
     │   ├── episode_0/
     │   │   └── data.mpds.mp4
