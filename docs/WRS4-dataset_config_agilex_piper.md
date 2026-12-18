@@ -1,4 +1,4 @@
-# WRS4 — Dataset Configuration: Piper
+# WRS4 — Dataset Configuration: AgileX Piper
 
 **Version:** 1  
 **Status:** Draft
@@ -7,9 +7,9 @@ The normative keywords defined in [WRS1](./WRS1-dataset.md) apply to this standa
 
 ## 1. Configuration
 
-**Configuration name:** `piper`
+**Configuration name:** `agilex_piper_wrs4`
 
-**Description:** Piper robot data configuration.
+**Description:** AgileX Piper robot data configuration.
 
 Datasets MUST conform to [WRS1 — Dataset Standard](./WRS1-dataset.md) and the requirements defined below.
 
