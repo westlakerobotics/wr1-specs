@@ -7,7 +7,7 @@ The normative keywords defined in [WRS1](./WRS1-dataset.md) apply to this standa
 
 ## 1. Configuration
 
-**Configuration name:** `agilex_piper_wrs4`
+**Configuration name:** `wrs4_agilex_piper`
 
 **Description:** AgileX Piper robot data configuration.
 

@@ -7,7 +7,7 @@ The normative keywords defined in [WRS1](./WRS1-dataset.md) apply to this standa
 
 ## 1. Configuration
 
-**Configuration name:** `unitree_g1_29dof_wrs3`
+**Configuration name:** `wrs3_unitree_g1_29dof`
 
 **Description:** Unitree G1 with a 29-DOF configuration.
 

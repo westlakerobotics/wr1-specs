@@ -28,9 +28,9 @@ Only `config_name` is restricted to a predefined set of values.
 
 | Configuration name | Applicable standard |
 |---|---|
-| `unitree_g1_29dof_wrs2` | [WRS2 — Unitree G1 29-DOF](./WRS2-dataset_config_unitree_g1_29dof.md) |
-| `unitree_g1_29dof_wrs3` | [WRS3 — Unitree G1 29-DOF](./WRS3-dataset_config_unitree_g1_29dof.md) |
-| `agilex_piper_wrs4` | [WRS4 — AgileX Piper](./WRS4-dataset_config_agilex_piper.md) |
+| `wrs2_unitree_g1_29dof` | [WRS2 — Unitree G1 29-DOF](./WRS2-dataset_config_unitree_g1_29dof.md) |
+| `wrs3_unitree_g1_29dof` | [WRS3 — Unitree G1 29-DOF](./WRS3-dataset_config_unitree_g1_29dof.md) |
+| `wrs4_agilex_piper` | [WRS4 — AgileX Piper](./WRS4-dataset_config_agilex_piper.md) |
 
 New configurations MUST be added to this table before use.
 
@@ -57,7 +57,7 @@ Episode fields, data types, sampling frequencies, and acquisition or processing 
 
 ```text
 <root>/
-└── unitree_g1_29dof_wrs2/
+└── wrs2_unitree_g1_29dof/
     ├── pick_and_place+wr1-robo-4g/
     │   ├── episode_0/
     │   │   └── data.mpds.mp4
