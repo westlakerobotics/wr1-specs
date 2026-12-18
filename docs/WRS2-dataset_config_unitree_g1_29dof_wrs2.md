@@ -19,7 +19,7 @@ Each episode MUST contain the following fields unless explicitly marked as optio
 
 | Field | Description | Frequency | Data structure |
 |---|---|---|---|
-| `task_description` | Task description, separated by steps [^1] | 100 Hz | `array((n,), dtype=str)` |
+| `task_description` | Task description, separated by steps [^1] | 100 Hz | `list[str]` |
 | `submode` | Optional; MUST be either `WAITING` or `COLLECTING` [^2] | 100 Hz | `str` |
 | `camera.front_head.rgb` | Head camera RGB image | 20 Hz | `array((h, w, 3), dtype=uint8)` |
 | `camera.front_head_wide.rgb` | Optional; wide-angle head camera RGB image | 20 Hz | `array((h, w, 3), dtype=uint8)` |
@@ -31,6 +31,6 @@ Each episode MUST contain the following fields unless explicitly marked as optio
 | `mocap.body.poses` | Motion capture body keypoint poses; each keypoint is represented as `[x, y, z, qw, qx, qy, qz]` | 100 Hz | `array((n_keypoints, 7), dtype=float64)` |
 | `mocap.hand.dof_positions` | Motion capture target hand joint DOF positions | 100 Hz | `array((d_hand,), dtype=float64)` |
 
-[^1]: Currently, all tasks involve only a single step; therefore, `n` is always 1.
+[^1]: Currently, all tasks involve only a single step; therefore, the list always contains one element.
 
 [^2]: `WAITING` is used during the data collector's preparation phase and mistake data collection, while `COLLECTING` is used during formal data collection. Under the current preprocessing pipeline, `WAITING` data participates in preprocessing and is removed after preprocessing is complete.
