@@ -30,6 +30,7 @@ Only `config_name` is restricted to a predefined set of values.
 |---|---|
 | `unitree_g1_29dof_wrs2` | [WRS2 — Unitree G1 29-DOF](./WRS2-dataset_config_unitree_g1_29dof_wrs2.md) |
 | `unitree_g1_29dof_wrs3` | [WRS3 — Unitree G1 29-DOF](./WRS3-dataset_config_unitree_g1_29dof_wrs3.md) |
+| `piper` | [WRS4 — Piper](./WRS4-dataset_config_piper.md) |
 
 New configurations MUST be added to this table before use.
 
